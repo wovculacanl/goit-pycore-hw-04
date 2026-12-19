@@ -23,14 +23,14 @@ The script contains the function `calculate_salary_stats(file_path).`, which ana
 
 **Test usage of the function:**
 ```python
-total, average = total_salary("task_01/salary.txt")
+total, average = calculate_salary_statsy("task_01/salary.txt")
 print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
 ```
 
 ### Task 2:  Structuring cat information (task_02.py)
 
 **Main characteristics:**
-* ** input data:** A string or Path object representing the path to the text file. Each line contains a unique ID, the cat's name, and its age, separated by commas (e.g., 60b90c1c13067a15887e1ae1,Tayson,3).
+* **input data:** A string or Path object representing the path to the text file. Each line contains a unique ID, the cat's name, and its age, separated by commas (e.g., 60b90c1c13067a15887e1ae1,Tayson,3).
 * **Output:** A list of dictionaries, where each dictionary contains the keys "id", "name", and "age"
 * **Data processing:** The function utilizes the context manager with for safe file opening and the split(',') method to unpack string data. If the file is missing, or has an invalid format or encoding, the function returns an empty list [].
 * **Modules used:** `pathlib`.
