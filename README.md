@@ -1,4 +1,4 @@
-# Homework: Python Basics Module 4
+# Homework: Python Core Module 4
 
 This repository contains a set of scripts completed as part of a hands-on project to learn file handling, data parsing, and exception management in Python. The project consists of 3 separate tasks that demonstrate working with text files, string manipulation, and standard data structures (tuples, lists, and dictionaries).
 
